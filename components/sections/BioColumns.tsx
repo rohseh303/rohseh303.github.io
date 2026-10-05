@@ -3,7 +3,7 @@ export default function BioColumns() {
     <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-16">
       <div>
         <p className="text-sm text-[#a0a0a0] leading-relaxed">
-          I'm a software engineer working on identity systems at Tools for Humanity. Previously, I was employee #3 and a founding engineer at Broccoli, where I helped scale the company from $0 to $10M+ ARR.
+          I'm an Engineering Fellow working on identity systems at Tools for Humanity. Previously, I was employee #3 and a founding engineer at Broccoli, where I helped scale the company from $0 to $10M+ ARR.
         </p>
       </div>
       <div>

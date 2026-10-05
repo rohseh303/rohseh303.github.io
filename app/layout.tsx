@@ -11,8 +11,8 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: 'Rohan Sehgal | Software Engineer',
-  description: 'Engineer at Tools for Humanity. Previously founding engineer at Broccoli (YC W22).',
+  title: 'Rohan Sehgal | Engineering Fellow',
+  description: 'Engineering Fellow at Tools for Humanity. Previously founding engineer at Broccoli (YC W22).',
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

@@ -33,7 +33,7 @@ export default function Home() {
 
               <div className="space-y-5 mt-8 text-sm md:text-base text-[#a0a0a0] leading-relaxed">
                 <p>
-                  I&apos;m a software engineer at{' '}
+                  I&apos;m an Engineering Fellow at{' '}
                   <a
                     className="text-white underline underline-offset-4 hover:text-[#c8c8c8]"
                     href="https://www.toolsforhumanity.com/"

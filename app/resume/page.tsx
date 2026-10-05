@@ -19,7 +19,7 @@ export default function ResumePage() {
           <header className="pb-8 border-b border-[rgba(255,255,255,0.1)] print:border-gray-300">
             <h1 className="text-3xl font-medium">Rohan Sehgal</h1>
             <p className="text-sm text-[#a0a0a0] mt-2">
-              Software engineer building identity and AI systems in San Francisco.
+              Engineering Fellow building identity and AI systems in San Francisco.
             </p>
             <div className="flex flex-wrap gap-5 mt-5 text-xs print:hidden">
               <PrintButton />
