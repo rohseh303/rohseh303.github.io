@@ -1,6 +1,13 @@
 {
   "posts": [
     {
+      "slug": "talkie",
+      "title": "Can we train an AI scientist for the 1930s?",
+      "date": "2026-12-14",
+      "excerpt": "I tried to get Talkie to rediscover dark matter. I ended up trying to figure out why it kept dividing by 60. A little side project, written up by AI with a light review from me.",
+      "tags": ["talkie", "post-training", "grpo"]
+    },
+    {
       "slug": "rust-eagle3",
       "github": "https://github.com/rohseh303/rust-eagle3",
       "title": "Making an EAGLE-3 draft faster at Rust",
