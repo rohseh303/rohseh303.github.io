@@ -7,7 +7,6 @@ export default function TalkieWriteup() {
     <div className="text-[15px] text-[#b8b8b8] leading-relaxed [&_a]:text-white [&_a]:underline [&_a]:underline-offset-4 [&_h2]:text-white [&_strong]:text-white [&_strong]:font-medium">
       <Callout>
         <strong>AI-generated write-up.</strong> I used Codex to run the experiments and write this post.
-        I gave it a quick read and haven’t independently checked every result. This was a side project for fun.
       </Callout>
 
       <p className="mb-4">
