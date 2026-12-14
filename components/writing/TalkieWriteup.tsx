@@ -4,12 +4,12 @@ const experiment = '/artifacts/talkie/experiment.html';
 
 export default function TalkieWriteup() {
   return (
-    <div className="text-[15px] text-[#b8b8b8] leading-relaxed [&_a]:text-white [&_a]:underline [&_a]:underline-offset-4 [&_h2]:text-white [&_strong]:text-white [&_strong]:font-medium">
+    <div className="text-[15px] text-[#a0a0a0] leading-relaxed [&_a]:text-white [&_a]:underline [&_a]:underline-offset-4 [&_h2]:text-white [&_strong]:text-white [&_strong]:font-medium">
       <Callout>
         <strong>AI-generated write-up.</strong> I used Codex to run the experiments and write this post.
       </Callout>
 
-      <p className="mb-4">
+      <p className="mb-4 text-white">
         In April, Alec Radford, Nick Levine and David Duvenaud released{' '}
         <a href="https://talkie-lm.com/introducing-talkie">Talkie</a>. They trained a 13B language model
         on historical English and tried to cut off its knowledge of the world at the end of 1930.

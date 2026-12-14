@@ -1,0 +1,124 @@
+/* The standalone experiment is served outside the Next.js layout.
+   Same Latin subset as the site's next/font build, licensed in OFL.txt. */
+@font-face {
+  font-family: "JetBrains Mono";
+  font-style: normal;
+  font-weight: 100 800;
+  font-display: swap;
+  src: url("./jetbrains-mono-latin.woff2") format("woff2");
+}
+:root {
+  color-scheme: dark;
+  --ink: #fff;
+  --muted: #a0a0a0;
+  --line: rgba(255,255,255,.14);
+  --light: #161616;
+  --teal: #ededed;
+  --rust: #ffb69c;
+  --sans: "JetBrains Mono", ui-monospace, monospace;
+  --serif: var(--sans);
+}
+html { scroll-padding-top: 84px; }
+body {
+  background: #0a0a0a;
+  color: var(--muted);
+  font: 15px/1.625 var(--sans);
+  overflow-wrap: anywhere;
+  -webkit-font-smoothing: antialiased;
+}
+::selection { color: #0a0a0a; background: white; }
+a { color: #dedede; text-underline-offset: 4px; }
+a:hover, strong, b { color: white; }
+strong, b { font-weight: 500; }
+nav {
+  background: rgb(10 10 10 / 92%);
+  backdrop-filter: blur(16px);
+  border-bottom: 1px solid var(--line);
+  padding: 20px max(24px, (100vw - 960px)/2);
+  gap: 24px;
+}
+nav a, header, .label { font-weight: 500; text-transform: uppercase; letter-spacing: .05em; }
+nav a { color: var(--muted); font-size: 13px; }
+nav a:first-child { color: white; font-weight: 500; }
+main {
+  max-width: 768px;
+  width: calc(100% - 64px);
+  border: 1px solid var(--line);
+  margin: 48px auto 64px;
+  padding: 32px;
+}
+.sheet { padding: 0; margin-top: 48px; }
+.sheet:first-child { margin-top: 0; }
+.sheet header { background: #000; border: 1px solid var(--line); padding: 8px 16px; margin-bottom: 24px; font-size: 13px; }
+.p1 header { display: none; }
+h1, h2, h3, .p1 h2 { color: white; font-weight: 500; letter-spacing: normal; line-height: 1.35; }
+h1 { font-size: 30px; line-height: 1.2; margin: 0 0 16px; }
+h2 { font-size: 21px; }
+h3, .p1 h2 { font-size: 17px; margin: 28px 0 12px; }
+.p1 .body>p:first-of-type { font-weight: 400; margin-bottom: 24px; }
+.p1 em { font-style: normal; }
+p { margin-bottom: 16px; }
+blockquote, .fine { border-left: 2px solid #666; padding-left: 16px; }
+.p1 .fine { padding: 16px; border: 1px solid var(--line); border-left: 2px solid #666; }
+figure, .viewer { background: transparent; border: 1px solid var(--line); padding: 16px; }
+figure { overflow-x: auto; }
+.label { font-size: 12px; }
+table, .bar, .time, .stack, #recordsbox, #truth, summary, #audit, #raw { font-size: 14px; }
+th { text-transform: uppercase; letter-spacing: .05em; font-size: 11px; }
+th, td { padding: 9px 5px; font-weight: 400; }
+td, .bar span:first-child { color: #ededed; }
+figcaption, .fine, .key { font-size: 13px; line-height: 1.65; }
+.line { background: #242424; }
+.line i { background: #ccc; }
+.dark i { background: #fff; }
+.slate i { background: #888; }
+.orange i { background: #d79b84; }
+.stack span { color: #090909; font-weight: 600; }
+.stack span:nth-child(1) { background: #eee !important; }
+.stack span:nth-child(2) { background: #aaa !important; }
+.stack span:nth-child(3) { background: #d79b84 !important; }
+.time div { border-color: #555; }
+/* Keep the categorical colors distinct on a near-black background. */
+svg [fill="#112e39"] { fill: #fff; }
+svg [fill="#006e66"] { fill: #8cdec6; }
+svg [fill="#577083"] { fill: #b0c2d4; }
+svg [fill="#b04929"] { fill: var(--rust); }
+svg [fill="#d3ddda"] { fill: #333; }
+svg [stroke="#006e66"] { stroke: #8cdec6; }
+svg [stroke="#112e39"] { stroke: #eee; }
+.viewer h3 { font: 500 20px/1.35 var(--sans); }
+#question { font: 15px/1.625 var(--sans); color: #ededed; }
+select, button { color: white; font: 13px var(--sans); border: 1px solid #444; background: #111; border-radius: 0; }
+button[aria-pressed=true] { background: #eee; color: #111; border-color: #eee; }
+button:enabled:hover, select:enabled:hover { border-color: #aaa; }
+.ok { color: #8cdec6; }
+pre { font: 13px/1.6 var(--sans); }
+:focus-visible { outline: 1px solid #fff; outline-offset: 3px; }
+@media (max-width: 768px) {
+  nav { justify-content: space-around; gap: 6px; padding: 18px 10px; }
+  nav a { font-size: 11px; }
+  nav a:first-child, nav a:nth-child(3) { display: none; }
+  main { width: calc(100% - 32px); padding: 20px; margin: 24px auto; }
+  body, .viewer #help { font-size: 14px; }
+  figure, .viewer { padding: 12px; margin-left: -8px; margin-right: -8px; }
+  table, .time, .bar, .stack { font-size: 12px; }
+  .bar { grid-template-columns: 33% 1fr 19%; }
+  .time { grid-template-columns: 1fr 1fr; display: grid; }
+  .time div { padding-top: 6px; }
+  .tools, .tools label { min-width: 0; }
+  .tools button { padding: 10px 7px; }
+  .viewer { scroll-margin-top: 4px; }
+  .label { font-size: 11px; }
+  h1 { font-size: 26px; }
+}
+.p7 svg text[x="0"][font-size="15"] { font-size: 13px; }
+@media (max-width: 640px) {
+  figure { margin-inline: -16px; padding-inline: 9px; }
+  table { font-size: 11px; overflow-wrap: normal; }
+  td, th { padding-inline: 3px; }
+  th { font-size: 10px; letter-spacing: normal; }
+  .p7 svg text { font-size: 20px; }
+  .p7 svg text[x="0"][font-size="15"] { font-size: 17px; }
+  .p7 svg circle { transform: translateX(82px) scaleX(.83); }
+  .p7 svg text[text-anchor="end"] { font-size: 17px; }
+}

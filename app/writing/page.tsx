@@ -11,7 +11,7 @@ const writing = (posts as BlogPost[])
 export default function WritingPage() {
   return (
     <>
-      <Navigation />
+      <Navigation stackOnMobile />
       <main className="min-h-screen pt-32 pb-16">
         <div className="max-w-5xl mx-auto px-6 md:px-8">
           <SectionHeader title="WRITING" />
